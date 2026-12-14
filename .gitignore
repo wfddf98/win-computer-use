@@ -1,0 +1,24 @@
+# Build outputs & compiled binaries
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.old
+*.old.*
+
+# Local runtime config / logs / user data
+policy.json
+audit.jsonl
+audit.jsonl.old
+macros.json
+*.log
+
+# IDE / OS metadata
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
